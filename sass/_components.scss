@@ -1,0 +1,116 @@
+.btn--primary {
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 999px;
+    background: linear-gradient(193deg, #9356DC -11.44%, #FF79DA 123.93%);
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+
+&:hover {
+    opacity: 0.85;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+}
+
+
+
+.restaurant-card  {
+    position: relative;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+
+img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    background: white;
+    flex-direction:row-reverse;
+}
+
+h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+p {
+    font-weight: 300;
+}
+}
+
+/* ======================
+   Cœur animé (Like)
+   ====================== */
+
+.heart-container {
+    position: relative;
+    top: -5px;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    
+}
+
+.heart-container i {
+    position:absolute;
+    top: 0;
+    left: 0;
+    font-size: 24px;
+    transition: opacity 0.3s ease , transform 0.2s ease;
+}
+
+/* Cœur vide (visible au départ) */
+.heart-outline {
+    color: #353535;
+    opacity: 1;
+}
+
+/* Cœur plein (invisible au départ) */
+.heart-filled {
+    opacity: 0;
+    background: linear-gradient(180deg, #FF79DA 0%, #9356DC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Animation au survol */
+.heart-container:hover .heart-outline {
+    opacity: 0;
+}
+
+.heart-container:hover .heart-filled {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+
+.badge-new {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: $tertiary-color;
+    color: #008766;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/*# sourceMappingURL=main.css.map */
